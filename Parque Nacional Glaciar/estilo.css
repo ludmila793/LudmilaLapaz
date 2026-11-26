@@ -1,0 +1,9 @@
+body{background-color: rgb(154, 212, 250);}
+p{color: rgb(0, 0, 0);}
+h2{color: rgb(0, 32, 214);}
+h3 {color:rgb(0,32,214)}
+h4{color:rgb(0,32,214)}
+
+ .card-img-top {
+      height: 200px;
+      object-fit: cover; }
